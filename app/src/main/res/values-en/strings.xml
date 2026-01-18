@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MOB2041_Assignment</string>
+
+    <string-array name="role_array">
+        <item>Employee</item>
+        <item>Manager</item>
+    </string-array>
+
+    <string-array name="employee_sort_array">
+        <item>By Employee ID</item>
+        <item>By Name</item>
+        <item>By Salary</item>
+        <item>By Position</item>
+    </string-array>
+
+    <string-array name="category_sort_array">
+        <item>By Category ID</item>
+        <item>By Category Name</item>
+    </string-array>
+
+    <string-array name="customer_sort_array">
+        <item>By Customer ID</item>
+        <item>By Customer Name</item>
+    </string-array>
+
+    <string-array name="product_sort_array">
+        <item>By Product ID</item>
+        <item>By Product Name</item>
+        <item>By Category</item>
+    </string-array>
+
+    <string-array name="receipt_sort_array">
+        <item>By Receipt ID</item>
+        <item>By Creation Date</item>
+        <item>By Total Amount</item>
+    </string-array>
+
+    <string-array name="orderby_array">
+        <item>Ascending</item>
+        <item>Descending</item>
+    </string-array>
+
+    <string-array name="search_array">
+        <item>By ID</item>
+        <item>By Name</item>
+    </string-array>
+
+    <string-array name="product_search_array">
+        <item>By ID</item>
+        <item>By Name</item>
+        <item>By Category</item>
+    </string-array>
+
+    <string-array name="receipt_search_array">
+        <item>By ID</item>
+        <item>By Customer Name</item>
+        <item>By Employee Name</item>
+    </string-array>
+
+    <string name="txtWelcome1">Welcome to</string>
+    <string name="txtWelcome2">JPMart Management App</string>
+    <string name="btnWelcome">Get Started</string>
+    <string name="txtLogin1">Greetings,</string>
+    <string name="txtLogin2">Please log in to continue</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="chkRemember">Remember me</string>
+    <string name="btnLogin">Log in</string>
+    <string name="txtHome1">Manage</string>
+    <string name="txtHome2">Statistic</string>
+    <string name="menu_category">Category</string>
+    <string name="menu_product">Product</string>
+    <string name="menu_customer">Customer</string>
+    <string name="menu_employee">Employee</string>
+    <string name="menu_invoice">Invoice</string>
+    <string name="menu_revenue">Revenue</string>
+    <string name="menu_top_product">Top Products</string>
+    <string name="menu_top_customer">Top Customers</string>
+    <string name="edtSearch">Search</string>
+    <string name="tvSort">Sort</string>
+    <string name="tvEmpty">List is empty!</string>
+    <string name="tvEmployee">List employees</string>
+    <string name="tvAddEmployee">Add new employee</string>
+    <string name="edtUsername">Type username</string>
+    <string name="edtPassword">Type password</string>
+    <string name="empInfo">Employee Information</string>
+    <string name="name">Name</string>
+    <string name="edtName">Type name</string>
+    <string name="salary">Salary</string>
+    <string name="edtSalary">Type salary</string>
+    <string name="role">Role</string>
+    <string name="edtEmail">Type email</string>
+    <string name="phone">Phone number</string>
+    <string name="edtPhone">Type phone number</string>
+    <string name="address">Address</string>
+    <string name="edtAddress">Type address</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="tvEditEmployee">Edit Employee Information</string>
+    <string name="accountInfo">Account Information</string>
+    <string name="empId">Id</string>
+    <string name="createAt">Date Created</string>
+    <string name="employee">Employee</string>
+    <string name="manager">Manager</string>
+    <string name="undefined">Undefined</string>
+    <string name="empty">Empty</string>
+    <string name="err_empty_username">Username must not be empty</string>
+    <string name="err_empty_password">Password must not be empty</string>
+    <string name="err_empty_name">Name must not be empty</string>
+    <string name="err_empty_salary">Salary must not be empty</string>
+    <string name="err_salary_positive">Salary must be greater than zero</string>
+    <string name="err_salary_invalid">Invalid salary format</string>
+    <string name="err_email_invalid">Email format is incorrect</string>
+    <string name="err_phone_invalid">Phone number format is incorrect</string>
+    <string name="err_username_invalid">Username must not contain special characters or spaces</string>
+    <string name="err_password_invalid">Password must not contain special characters or spaces</string>
+    <string name="addtionalInfo">Additional Information</string>
+    <string name="add_employee_success">Employee added successfully!</string>
+    <string name="add_employee_failed">Failed to add employee!</string>
+    <string name="edit_employee_success">Employee updated successfully!</string>
+    <string name="edit_employee_failed">Failed to update employee!</string>
+    <string name="dialog_title_delete">Delete Employee</string>
+    <string name="dialog_msg_delete">Are you sure you want to delete employee %1$s?</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete_success">Deleted %1$s</string>
+    <string name="delete_failed">Failed to delete!</string>
+    <string name="empty_username">Username must not be empty</string>
+    <string name="empty_password">Password must not be empty</string>
+    <string name="login_failed">Incorrect username or password</string>
+    <string name="oldpassword">Enter old password</string>
+    <string name="newpassword">Enter new password</string>
+    <string name="confirmpassword">Confirm password</string>
+    <string name="changeemail">Enter new email</string>
+    <string name="changephone">Enter new phone number</string>
+    <string name="changeaddress">Enter new address</string>
+    <string name="changename">Enter new name</string>
+    <string name="titleChangeAddress">Change Address</string>
+    <string name="titleChangeEmail">Change Email</string>
+    <string name="titleChangePhone">Change Phone Number</string>
+    <string name="titleChangeName">Change Name</string>
+    <string name="titleChangePassword">Change Password</string>
+    <string name="err_empty_address">Address cannot be empty!</string>
+    <string name="err_empty_field">Fields must not be empty!</string>
+    <string name="err_oldpassword_incorrect">Old password is incorrect!</string>
+    <string name="err_password_notmatch">Password and confirmation do not match!</string>
+    <string name="edit_profile_success">Profile updated successfully!</string>
+    <string name="edit_profile_failed">Profile update failed!</string>
+    <string name="press_again_to_exit">Press back again to exit</string>
+    <string name="err_delete_youraccount">You can\'t delete yourself!</string>
+    <string name="tvCategories">List Categories</string>
+    <string name="cateId">Category ID</string>
+    <string name="cateName">Category Name</string>
+    <string name="cateProduct">Number of Products</string>
+    <string name="changeCategoryName">Enter Category Name</string>
+    <string name="dialog_title_add_category">Add New Category</string>
+    <string name="add_category_success">Category added successfully</string>
+    <string name="add_category_failed">Failed to add category</string>
+    <string name="dialog_title_delete_category">Delete Category</string>
+    <string name="dialog_msg_delete_category">"Are you sure you want to delete category %1$s?"</string>
+    <string name="dialog_title_edit_category">Edit Category</string>
+    <string name="edit_category_success">Category updated successfully</string>
+    <string name="edit_category_failed">Failed to update category!</string>
+    <string name="tvAddCustomer">Add New Customer</string>
+    <string name="customerInfo">Customer Information</string>
+    <string name="tvCustomer">List customers</string>
+    <string name="cusId">Customer ID</string>
+    <string name="email">Email</string>
+    <string name="account">Account</string>
+    <string name="add_customer_failed">Failed to add customer</string>
+    <string name="add_customer_success">Customer added successfully</string>
+    <string name="tvEditCustomer">Edit Customer Information</string>
+    <string name="edit_customer_success">Customer information updated successfully!</string>
+    <string name="edit_customer_failed">Failed to update customer information</string>
+    <string name="dialog_msg_delete_customer">Are you sure you want to delete customer %1$s?</string>
+    <string name="dialog_title_delete_customer">Delete Customer</string>
+    <string name="tvProduct">List products</string>
+    <string name="prodID">Product ID:</string>
+    <string name="prodName">Product Name</string>
+    <string name="prodUnit">Unit</string>
+    <string name="prodPrice">Price</string>
+    <string name="prodDate">Entry Date</string>
+    <string name="prodCate">Category:</string>
+    <string name="quantity">Qty:</string>
+    <string name="dialog_title_delete_product">Delete Product</string>
+    <string name="tvAddProduct">Add New Product</string>
+    <string name="productInfo">Product Information</string>
+    <string name="prodQuantity">Quantity</string>
+    <string name="edtProdName">Enter product name</string>
+    <string name="edtProdUnit">Enter unit</string>
+    <string name="edtProdQuantity">Enter quantity</string>
+    <string name="edtProdPrice">Enter price</string>
+    <string name="err_empty_produnit">Unit must not be empty!</string>
+    <string name="err_empty_prodquantity">Quantity must not be empty</string>
+    <string name="err_empty_prodprice">Price must not be empty</string>
+    <string name="err_prodquantity_invalid">Invalid quantity</string>
+    <string name="err_prodprice_invalid">Invalid price!</string>
+    <string name="add_product_success">Product added successfully</string>
+    <string name="add_product_failed">Failed to add product</string>
+    <string name="tvEditProduct">Edit Product Information</string>
+    <string name="edit_product_success">Product edited successfully</string>
+    <string name="edit_product_failed">Failed to edit product</string>
+    <string name="add_cart_success">Product added to cart</string>
+    <string name="add_cart_failed">Failed to add to cart</string>
+    <string name="tvCart">Cart</string>
+    <string name="btnCheckout">Checkout</string>
+    <string name="price">Price:</string>
+    <string name="customer">Customer:</string>
+    <string name="tvSum">Total:</string>
+    <string name="outOfStock">Out of stock</string>
+    <string name="min_quantity_warning">Minimum quantity is 1</string>
+    <string name="dialog_msg_delete_allcart">Confirm clearing the cart?</string>
+    <string name="dialog_title_delete_allcart">Clear Cart</string>
+    <string name="delete_allcart_success">Cart has been cleared!</string>
+    <string name="dialog_msg_checkout">Confirm payment for this order?</string>
+    <string name="dialog_title_checkout">Checkout</string>
+    <string name="add_receipt_failed">Failed to process the receipt!</string>
+    <string name="add_receipt_success">Receipt processed successfully</string>
+    <string name="tvReceipt">List Receipts</string>
+    <string name="tvReceiptId">Receipt ID:</string>
+    <string name="tvCustomerReceipt">Customer:</string>
+    <string name="tvEmployeeReceipt">Created by:</string>
+    <string name="dialog_msg_delete_receipt">Do you want to delete receipt %1$s?</string>
+    <string name="dialog_title_delete_receipt">Delete Receipt</string>
+    <string name="dialog_msg_delete_category_notempty">
+    This category contains products. Deleting the category will also remove all products within it. Are you sure you want to continue?
+</string>
+    <string name="err_maximum_quantity">Purchase quantity must not exceed the quantity in stock</string>
+    <string name="err_empty_customer">Customer list is empty! Please add a new customer</string>
+    <string name="err_empty_category">Category list is empty! Please add a new category</string>
+    <string name="tvIncome">Revenue Statistics</string>
+    <string name="tvTopCustomer">Top Customers</string>
+    <string name="tvTopProduct">Top Products</string>
+    <string name="dateChoose">Select Statistic Date</string>
+    <string name="dateStart">From Date</string>
+    <string name="dateEnd">To Date</string>
+    <string name="Statistic">Statistics</string>
+    <string name="btnReset">Reset</string>
+    <string name="err_empty_date">Please select both dates</string>
+    <string name="err_end_before_start">The end date cannot be earlier than the start date</string>
+    <string name="err_invalid_date_format">Invalid date format</string>
+    <string name="empty_data">No data for these dates</string>
+    <string name="revenue_report_range">Revenue from %1$s to %2$s\nTotal revenue: %3$s VND</string>
+    <string name="numberShow">Number to Display</string>
+    <string name="sold">Sold</string>
+    <string name="language">Change Language</string>
+    <string name="logout">Log Out</string>
+    <string name="tvNoti">Notification</string>
+    <string name="title">Title:</string>
+    <string name="context">Content</string>
+
+    <string name="noti_title_out_of_stock">Product Out of Stock!</string>
+    <string name="noti_content_out_of_stock">The product "%1$s" is out of stock! Please restock!</string>
+
+    <string name="noti_title_account_update">Account Updated by Manager</string>
+    <string name="noti_content_account_update">Manager "%1$s" has just updated your account information!</string>
+
+    <string name="noti_title_default">Notification</string>
+    <string name="noti_content_default">%1$s</string>
+
+    <string name="edtCusName">Enter customer name</string>
+
+    <string name="delete_noti_success">Notification deleted</string>
+    <string name="delete_allnoti_success">All notifications deleted</string>
+
+    <string name="dialog_title_delete_allnoti">Clear Notifications</string>
+    <string name="dialog_msg_delete_allnoti">Are you sure you want to delete all notifications?</string>
+</resources>

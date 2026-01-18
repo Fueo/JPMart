@@ -1,0 +1,263 @@
+<resources>
+    <string name="app_name">MOB2041_Assignment</string>
+
+    <string-array name="role_array">
+        <item>Nhân viên</item>
+        <item>Quản lý</item>
+    </string-array>
+
+    <string-array name="employee_sort_array">
+        <item>Theo mã NV</item>
+        <item>Theo tên</item>
+        <item>Theo lương</item>
+        <item>Theo chức vụ</item>
+    </string-array>
+
+    <string-array name="category_sort_array">
+        <item>Theo mã danh mục</item>
+        <item>Theo tên danh mục</item>
+    </string-array>
+
+    <string-array name="customer_sort_array">
+        <item>Theo mã khách hàng</item>
+        <item>Theo tên khách hàng</item>
+    </string-array>
+
+    <string-array name="product_sort_array">
+        <item>Theo mã sản phẩm</item>
+        <item>Theo tên sản phẩm</item>
+        <item>Theo danh mục</item>
+    </string-array>
+
+    <string-array name="receipt_sort_array">
+        <item>Theo mã hóa đơn</item>
+        <item>Theo ngày tạo</item>
+        <item>Theo tổng tiền</item>
+    </string-array>
+
+
+    <string-array name="orderby_array">
+        <item>Tăng dần</item>
+        <item>Giảm dần</item>
+    </string-array>
+
+    <string-array name="search_array">
+        <item>Theo mã</item>
+        <item>Theo tên</item>
+    </string-array>
+
+    <string-array name="product_search_array">
+        <item>Theo mã</item>
+        <item>Theo tên</item>
+        <item>Theo danh mục</item>
+    </string-array>
+
+    <string-array name="receipt_search_array">
+        <item>Theo mã</item>
+        <item>Theo tên KH</item>
+        <item>Theo tên NV</item>
+    </string-array>
+
+    <string name="txtWelcome1">Chào mừng đến</string>
+    <string name="txtWelcome2">Ứng dụng quản lý JPMart</string>
+    <string name="btnWelcome">Bắt đầu</string>
+    <string name="txtLogin1">Xin chào,</string>
+    <string name="txtLogin2">Đăng nhập để tiếp tục</string>
+    <string name="username">Tên TK</string>
+    <string name="password">Mật khẩu</string>
+    <string name="chkRemember">Ghi nhớ tài khoản</string>
+    <string name="btnLogin">Đăng nhập</string>
+    <string name="txtHome1">Quản lý</string>
+    <string name="txtHome2">Thống kê</string>
+    <string name="menu_category">Danh mục</string>
+    <string name="menu_product">Sản phẩm</string>
+    <string name="menu_customer">Khách hàng</string>
+    <string name="menu_employee">Nhân viên</string>
+    <string name="menu_invoice">Hóa đơn</string>
+    <string name="menu_revenue">Doanh thu</string>
+    <string name="menu_top_product">Top sản phẩm</string>
+    <string name="menu_top_customer">Top khách hàng</string>
+    <string name="edtSearch">Tìm kiếm</string>
+    <string name="tvSort">Sắp xếp</string>
+    <string name="tvEmpty">Danh sách đang trống!</string>
+    <string name="tvEmployee">Danh sách nhân viên</string>
+    <string name="tvAddEmployee">Thêm nhân viên mới</string>
+    <string name="edtUsername">Nhập tên đăng nhập</string>
+    <string name="edtPassword">Nhập mật khẩu</string>
+    <string name="empInfo">Thông tin nhân viên</string>
+    <string name="name">Tên</string>
+    <string name="edtName">Nhập tên nhân viên</string>
+    <string name="salary">Lương</string>
+    <string name="edtSalary">Nhập lương</string>
+    <string name="role">Chức vụ</string>
+    <string name="edtEmail">Nhập email</string>
+    <string name="phone">Điện thoại</string>
+    <string name="edtPhone">Nhập số diện thoại</string>
+    <string name="address">Địa chỉ</string>
+    <string name="edtAddress">Nhập địa chỉ</string>
+    <string name="cancel">Hủy</string>
+    <string name="save">Lưu</string>
+    <string name="tvEditEmployee">Sửa thông tin nhân viên</string>
+    <string name="accountInfo">Thông tin tài khoản</string>
+    <string name="empId">Mã NV</string>
+    <string name="createAt">Ngày tạo</string>
+    <string name="employee">Nhân viên</string>
+    <string name="manager">Quản lý</string>
+    <string name="undefined">Không xác định</string>
+    <string name="empty">Trống</string>
+    <string name="err_empty_username">Không được để trống tên đăng nhập</string>
+    <string name="err_empty_password">Không được để trống mật khẩu</string>
+    <string name="err_empty_name">Không được để trống tên</string>
+    <string name="err_empty_salary">Không được để trống lương nhân viên</string>
+    <string name="err_salary_positive">Lương nhân viên phải lớn hơn không</string>
+    <string name="err_salary_invalid">Lương không hợp lệ</string>
+    <string name="err_email_invalid">Email nhập không đúng định dạng</string>
+    <string name="err_phone_invalid">Số điện thoại nhập không đúng định dạng</string>
+    <string name="err_username_invalid">Tên đăng nhập không được chứa ký tự đặc biệt hoặc khoảng trắng</string>
+    <string name="err_password_invalid">Mật khẩu không được chứa ký tự đặc biệt hoặc khoảng trắng</string>
+    <string name="addtionalInfo">Thông tin phụ</string>
+    <string name="add_employee_success">Thêm nhân viên thành công!</string>
+    <string name="add_employee_failed">Thêm thất bại!</string>
+    <string name="edit_employee_success">Sửa nhân viên thành công!</string>
+    <string name="edit_employee_failed">Sửa thất bại!</string>
+    <string name="dialog_title_delete">Xóa nhân viên</string>
+    <string name="dialog_msg_delete">Bạn có chắc chắn muốn xóa nhân viên %1$s không?</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="delete_success">Đã xoá %1$s</string>
+    <string name="delete_failed">Xóa thất bại!</string>
+    <string name="empty_username">Không được để trống tài khoản</string>
+    <string name="empty_password">Không được để trống mật khẩu</string>
+    <string name="login_failed">Tài khoản hoặc mật khẩu không đúng</string>
+    <string name="oldpassword">Nhập mật khẩu cũ</string>
+    <string name="newpassword">Nhập mật khẩu mới</string>
+    <string name="confirmpassword">Xác nhận mật khẩu</string>
+    <string name="changeemail">Nhập email mới</string>
+    <string name="changephone">Nhập số điện thoại mới</string>
+    <string name="changeaddress">Nhập địa chỉ mới</string>
+    <string name="changename">Nhập tên mới</string>
+    <string name="titleChangeAddress">Thay đổi địa chỉ</string>
+    <string name="titleChangeEmail">Thay đổi Email</string>
+    <string name="titleChangePhone">Thay đổi số điện thoại</string>
+    <string name="titleChangeName">Thay đổi tên</string>
+    <string name="titleChangePassword">Thay đổi mật khẩu</string>
+    <string name="err_empty_address">Không được để trống địa chỉ!</string>
+    <string name="err_empty_field">Không được để trống bất kì trường thông tin nào!</string>
+    <string name="err_oldpassword_incorrect">Mật khẩu cũ không đúng!</string>
+    <string name="err_password_notmatch">Mật khẩu không trùng với xác nhận mật khẩu!</string>
+    <string name="edit_profile_success">Thay đổi thông tin thành công!</string>
+    <string name="edit_profile_failed">Thay đổi thông tin thất bại!</string>
+    <string name="press_again_to_exit">Nhấn lần nữa để thoát</string>
+    <string name="err_delete_youraccount">Bạn không thể xóa chính mình!</string>
+    <string name="tvCategories">Quản lý danh mục</string>
+    <string name="cateId">Mã danh mục</string>
+    <string name="cateName">Tên danh mục</string>
+    <string name="cateProduct">Số mặt hàng</string>
+    <string name="changeCategoryName">Nhập tên danh mục</string>
+    <string name="dialog_title_add_category">Thêm danh mục mới</string>
+    <string name="add_category_success">Thêm danh mục thành công</string>
+    <string name="add_category_failed">Thêm danh mục thất bại</string>
+    <string name="dialog_title_delete_category">Xóa danh mục</string>
+    <string name="dialog_msg_delete_category">"Bạn có chắc muốn xóa danh mục %1$s không?"</string>
+    <string name="dialog_title_edit_category">Chỉnh sửa danh mục</string>
+    <string name="edit_category_success">Chỉnh sửa danh mục thành công</string>
+    <string name="edit_category_failed">Chỉnh sửa danh mục thất bại!</string>
+    <string name="tvAddCustomer">Thêm khách hàng mới</string>
+    <string name="customerInfo">Thông tin khách hàng</string>
+    <string name="tvCustomer">Danh sách khách hàng</string>
+    <string name="cusId">Mã KH</string>
+    <string name="email">Email</string>
+    <string name="account">Tài khoản</string>
+    <string name="add_customer_failed">Thêm khách hàng thất bại</string>
+    <string name="add_customer_success">Thêm khách hàng thành công</string>
+    <string name="tvEditCustomer">Sửa thông tin khách hàng</string>
+    <string name="edit_customer_success">Sửa thông tin khách hàng thành công!</string>
+    <string name="edit_customer_failed">Sửa thông tin khách hàng thất bại</string>
+    <string name="dialog_msg_delete_customer">Bạn có chắc muốn xóa khách hàng %1$s không?</string>
+    <string name="dialog_title_delete_customer">Xóa khách hàng</string>
+    <string name="tvProduct">Danh sách hàng hóa</string>
+    <string name="prodID">Mã SP:</string>
+    <string name="prodName">Tên SP</string>
+    <string name="prodUnit">Đơn vị tính</string>
+    <string name="prodPrice">Đơn giá</string>
+    <string name="prodDate">Ngày nhập</string>
+    <string name="prodCate">Danh mục: </string>
+    <string name="quantity">SL: </string>
+    <string name="dialog_title_delete_product">Xóa sản phẩm</string>
+    <string name="tvAddProduct">Thêm sản phẩm mới</string>
+    <string name="productInfo">Thông tin sản phẩm</string>
+    <string name="prodQuantity">Số lượng</string>
+    <string name="edtProdName">Nhập tên sản phẩm</string>
+    <string name="edtProdUnit">Nhập đơn vị tính</string>
+    <string name="edtProdQuantity">Nhập số lượng</string>
+    <string name="edtProdPrice">Nhập đơn giá</string>
+    <string name="err_empty_produnit">Không được để trống đơn vị tính!</string>
+    <string name="err_empty_prodquantity">Không được để trống số lượng</string>
+    <string name="err_empty_prodprice">Không được để trống đơn giá</string>
+    <string name="err_prodquantity_invalid">Số lượng hàng nhập không hợp lệ</string>
+    <string name="err_prodprice_invalid">Đơn giá nhập không hợp lệ!</string>
+    <string name="add_product_success">Thêm sản phẩm thành công</string>
+    <string name="add_product_failed">Thêm sản phẩm thất bại</string>
+    <string name="tvEditProduct">Chỉnh sửa thông tin sản phẩm</string>
+    <string name="edit_product_success">Chỉnh sửa sản phẩm thành công</string>
+    <string name="edit_product_failed">Sửa sản phẩm thất bại</string>
+    <string name="add_cart_success">Đã thêm sản phẩm vào giỏ hàng</string>
+    <string name="add_cart_failed">Thêm vào giỏ hàng thất bại</string>
+    <string name="tvCart">Giỏ hàng</string>
+    <string name="btnCheckout">Thanh toán</string>
+    <string name="price">Giá:</string>
+    <string name="customer">Khách hàng:</string>
+    <string name="tvSum">"Tổng cộng: "</string>
+    <string name="outOfStock">Hết hàng</string>
+    <string name="min_quantity_warning">Số lượng tối thiểu là 1</string>
+    <string name="dialog_msg_delete_allcart">Xác nhận làm trống giỏ hàng?</string>
+    <string name="dialog_title_delete_allcart">Làm trống giỏ hàng</string>
+    <string name="delete_allcart_success">Giỏ hàng đã được làm trống!</string>
+    <string name="dialog_msg_checkout">Xác nhận thanh toán đơn hàng?</string>
+    <string name="dialog_title_checkout">Thanh toán</string>
+    <string name="add_receipt_failed">Thanh toán hóa đơn thất bại!</string>
+    <string name="add_receipt_success">Thanh toán hóa đơn thành công</string>
+    <string name="tvReceipt">Danh sách hóa đơn</string>
+    <string name="tvReceiptId">Mã HD:</string>
+    <string name="tvCustomerReceipt">Khách hàng:</string>
+    <string name="tvEmployeeReceipt">Người lập:</string>
+    <string name="dialog_msg_delete_receipt">Bạn có muốn xóa hóa đơn %1$s ?</string>
+    <string name="dialog_title_delete_receipt">Xóa hóa đơn</string>
+    <string name="dialog_msg_delete_category_notempty">&#10; Danh mục này đang chứa sản phẩm. Việc xóa danh mục sẽ khiến toàn bộ sản phẩm thuộc danh mục này cũng bị xóa. Bạn có chắc chắn muốn tiếp tục?</string>
+    <string name="err_maximum_quantity">Số lượng mua không được lớn hơn số lượng trong kho hàng</string>
+    <string name="err_empty_customer">Danh sách khách hàng rỗng! Vui lòng tạo mới khách hàng</string>
+    <string name="err_empty_category">Danh sách danh mục rỗng! Vui lòng tạo danh mục mới</string>
+    <string name="tvIncome">Thống kê doanh thu</string>
+    <string name="tvTopCustomer">Top khách hàng</string>
+    <string name="tvTopProduct">Top sản phẩm</string>
+    <string name="dateChoose">Chọn ngày thống kê</string>
+    <string name="dateStart">Từ ngày</string>
+    <string name="dateEnd">Đến ngày</string>
+    <string name="Statistic">Thống kê</string>
+    <string name="btnReset">Nhập lại</string>
+    <string name="err_empty_date">Vui lòng chọn cả hai ngày</string>
+    <string name="err_end_before_start">Ngày kết thúc không được nhỏ hơn ngày bắt đầu</string>
+    <string name="err_invalid_date_format">Định dạng ngày không hợp lệ</string>
+    <string name="empty_data">Không có dữ liệu trong những ngày này</string>
+    <string name="revenue_report_range">Doanh thu từ ngày %1$s đến ngày %2$s\nTổng doanh thu: %3$s VNĐ</string>
+    <string name="numberShow">Số lượng hiển thị</string>
+    <string name="sold">Đã bán</string>
+    <string name="language">Đổi ngôn ngữ</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="tvNoti">Thông báo</string>
+    <string name="title">Tiêu đề:</string>
+    <string name="context">Nội dung</string>
+    <string name="noti_title_out_of_stock">Sản phẩm hết hàng!</string>
+    <string name="noti_content_out_of_stock">Sản phẩm "%1$s" đã hết hàng! Vui lòng bổ sung thêm!</string>
+
+    <string name="noti_title_account_update">Quản lý cập nhật tài khoản</string>
+    <string name="noti_content_account_update">Quản lý "%1$s" vừa cập nhật thông tin tài khoản của bạn!</string>
+
+    <string name="noti_title_default">Thông báo</string>
+    <string name="noti_content_default">%1$s</string>
+    <string name="edtCusName">Nhập tên khách hàng</string>
+    <string name="delete_noti_success">Đã xóa thông báo</string>
+    <string name="delete_allnoti_success">Đã xóa tất cả thông báo</string>
+    <string name="dialog_title_delete_allnoti">Làm trống thông báo</string>
+    <string name="dialog_msg_delete_allnoti">Xác nhận xóa tất cả thông báo?</string>
+
+</resources>
